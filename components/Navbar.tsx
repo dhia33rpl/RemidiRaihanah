@@ -66,12 +66,8 @@ export default function Navbar() {
         {/* LOGO */}
         <div className="mb-10">
           <h1 className="text-3xl font-bold text-cyan-400">
-            Jejee.dev
+            Navbar
           </h1>
-
-          <p className="text-slate-400 text-sm mt-2">
-            Frontend Developer
-          </p>
         </div>
 
         {/* MENU */}
